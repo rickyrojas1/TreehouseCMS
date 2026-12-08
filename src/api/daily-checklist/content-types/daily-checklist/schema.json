@@ -1,0 +1,50 @@
+{
+  "kind": "collectionType",
+  "collectionName": "daily_checklists",
+  "info": {
+    "singularName": "daily-checklist",
+    "pluralName": "daily-checklists",
+    "displayName": "Daily Checklist",
+    "description": "One tab of a daily checklist page in admin tools (e.g. Upstairs > Closing). Only published entries show up. Who can open a page and where it posts in Discord are set in code."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "page": {
+      "type": "enumeration",
+      "enum": ["inventory", "upstairs", "dispatch"],
+      "required": true
+    },
+    "key": {
+      "type": "string",
+      "required": true,
+      "regex": "^[a-z0-9-]+$"
+    },
+    "description": {
+      "type": "text"
+    },
+    "footnote": {
+      "type": "text"
+    },
+    "perTaskNames": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    },
+    "sortOrder": {
+      "type": "integer",
+      "default": 0
+    },
+    "tasks": {
+      "type": "component",
+      "repeatable": true,
+      "component": "checklist.task"
+    }
+  }
+}

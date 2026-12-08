@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "checklist_shift_ops",
+  "info": {
+    "singularName": "checklist-shift-op",
+    "pluralName": "checklist-shift-ops",
+    "displayName": "Checklist Shift Op",
+    "description": "One change to a day's checklist shift (a checkmark, an assignment, a crew name). Admin tools replays them in id order on top of the Checklist Shift entry, so devices never overwrite each other. Server API token only: never grant Public or Authenticated permissions on this type."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "opId": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "shiftKey": {
+      "type": "string",
+      "required": true
+    },
+    "op": {
+      "type": "json",
+      "required": true
+    }
+  }
+}

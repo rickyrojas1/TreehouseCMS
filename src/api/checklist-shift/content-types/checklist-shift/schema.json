@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "checklist_shifts",
+  "info": {
+    "singularName": "checklist-shift",
+    "pluralName": "checklist-shifts",
+    "displayName": "Checklist Shift",
+    "description": "One day's starting point for a daily checklist page (the crew carried over from the last shift). The day's changes are Checklist Shift Ops on top of it. Written by admin tools with the server API token only: never grant Public or Authenticated permissions on this type."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "shiftKey": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "page": {
+      "type": "enumeration",
+      "enum": [
+        "inventory",
+        "upstairs",
+        "dispatch"
+      ],
+      "required": true
+    },
+    "date": {
+      "type": "date",
+      "required": true
+    },
+    "data": {
+      "type": "json"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_checklist_tasks",
+  "info": {
+    "displayName": "task",
+    "icon": "check",
+    "description": "One checkable task. Tasks with the same group show together under that heading."
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "note": {
+      "type": "text"
+    },
+    "group": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "key": {
+      "type": "string",
+      "regex": "^[a-z0-9-]*$"
+    }
+  }
+}
